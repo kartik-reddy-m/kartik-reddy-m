@@ -36,7 +36,7 @@
 | [**AskKartik.AI**](https://github.com/kartik-reddy-m/askkartikai-chatbot) 🟢 [**Live Demo**](https://askkartikai-chatbot.onrender.com) | Multi-user AI chatbot with streaming responses, OAuth 2.0 auth & live web search | FastAPI · Groq/Llama 3.3 · PostgreSQL |
 | [**Genie NL2SQL**](https://github.com/kartik-reddy-m/genie-nl2sql) | 3-tier microservice turning natural language into executable SQL | React · FastAPI · Databricks Genie |
 | [**House Price Predictor**](https://github.com/kartik-reddy-m/house-price-prediction-using-ml) | ML web app predicting house prices | Scikit-learn · Streamlit |
-| [**Educational Keylogger**](https://github.com/kartik-reddy-m/key_logger-encoding-decoding) | Consent-gated keystroke tool with Fernet encryption (security internship) | Python · pynput · customtkinter |
+| [**Educational Keylogger**](https://github.com/kartik-reddy-m/key_logger-encoding-decoding) 🟢 [**Live Demo**](https://kartik-reddy-m.github.io/key_logger-encoding-decoding/) | Consent-gated keystroke tool with Fernet encryption (security internship) | Python · pynput · customtkinter |
 
 ### 📊 GitHub Stats
 
