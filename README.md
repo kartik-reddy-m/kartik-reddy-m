@@ -41,6 +41,10 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kartik-reddy-m&show_icons=true&theme=radical&hide_border=true" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartik-reddy-m&layout=compact&theme=radical&hide_border=true" alt="top langs"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kartik-reddy-m&theme=github_dark" alt="GitHub stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kartik-reddy-m&theme=github_dark" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com/?user=kartik-reddy-m&theme=github-dark&hide_border=true" alt="Contribution streak"/>
 </p>
