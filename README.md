@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Karthik Reddy M 👋</h1>
-<h3 align="center">Computer Science (AI & ML) Undergraduate · Full-Stack & AI Developer</h3>
+<h3 align="center">Computer Science & Engineering - (AI & ML) Undergraduate · Full-Stack & AI Developer</h3>
 
 <p align="center">
   <a href="https://kartik-reddy-m.github.io"><img src="https://img.shields.io/badge/Portfolio-64ffda?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
